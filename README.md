@@ -150,10 +150,10 @@ flowchart LR
 
 | 项目 | 内容 |
 | --- | --- |
-| 当前版本 | `1.3.52-beta.5` |
+| 当前版本 | `1.3.52-beta.6` |
 | 适用平台 | Windows x64 |
-| 更新亮点 | 改进合并货运场景下客户、销售订单与售后案例的关联及售后编辑校验。 |
-| 下载 | [直接下载 Windows 安装包（EXE）](https://github.com/kmm331752-ai/scims-beta-downloads/releases/download/v1.3.52-beta.5/Supplier-Customer-Management-System-Beta-Setup-1.3.52-beta.5.exe) |
+| 更新亮点 | 跨币种客户报价和原币采购、订单收货数量校验，以及账款与售后导入货运关联校验。 |
+| 下载 | [直接下载 Windows 安装包（EXE）](https://github.com/kmm331752-ai/scims-beta-downloads/releases/download/v1.3.52-beta.6/Supplier-Customer-Management-System-Beta-Setup-1.3.52-beta.6.exe) |
 | 历史版本 | [GitHub Releases](https://github.com/kmm331752-ai/scims-beta-downloads/releases) |
 
 首次使用请先[联系开发者申请试用与激活授权](#申请使用与联系开发者)，然后下载并安装软件、完成内测激活、选择本地工作区并创建管理员账号。可以先使用内置演示工作区熟悉操作，再逐步导入正式资料。
