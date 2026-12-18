@@ -4,9 +4,76 @@
 
 从客户第一次询盘，到供应商寻源、产品匹配、成本核算、报价、采购、订单履约、货运、收付款和售后，将原本分散在 Excel、邮件、聊天记录和各类文件夹里的业务信息集中管理。业务人员随时查找单据与客户历史，管理人员从经营驾驶舱掌握待办、资金和交期。
 
-[下载最新 Windows 内测版](https://github.com/kmm331752-ai/scims-beta-downloads/releases/latest) · [查看所有版本](https://github.com/kmm331752-ai/scims-beta-downloads/releases) · [联系开发者](#联系交流)
+[**申请使用 · 联系开发者**](#申请使用与联系开发者) · [查看最新内测版](https://github.com/kmm331752-ai/scims-beta-downloads/releases/latest) · [实际软件界面](#实际软件界面)
 
-> 当前公开版本为 Windows x64 内测版。安装后需有效的内测激活授权；欢迎实际采购、外贸和供应链从业者参与试用、提出需求和交流业务流程。
+> **想体验或在自己的业务中使用 SCIMS？请先联系开发者 Lab 申请试用与激活授权。** 当前提供 Windows x64 内测版，欢迎个人业务员、外贸公司及采购团队联系交流。
+>
+> 邮箱：[l3254366784@outlook.com](mailto:l3254366784@outlook.com) · [微信扫码联系](#申请使用与联系开发者)
+
+## 实际软件界面
+
+以下图片均为 `1.3.52-beta.5` 同版本 Electron 软件的真实运行截图，使用系统内置演示工作区。点击任意图片可查看 1440 × 900 高清原图。
+
+### 经营驾驶舱
+
+实时查看应收应付、在执行销售订单、活跃报价池，以及到期、逾期和采购交期提醒。
+
+[![SCIMS 经营驾驶舱](assets/screenshots/01-dashboard.png)](assets/screenshots/01-dashboard.png)
+
+### 客户管理与项目全览
+
+| 客户工作台 | 项目全览与订单履约关系 |
+| --- | --- |
+| [![客户工作台](assets/screenshots/02-customer-workspace.png)](assets/screenshots/02-customer-workspace.png) | [![项目全览与订单履约关系](assets/screenshots/03-project-flow.png)](assets/screenshots/03-project-flow.png) |
+| 客户资料、跨项目风险与跟进待办 | 查看销售订单关联的采购、制造、质检、物流与财务记录 |
+
+### 供应商与产品档案
+
+| 供应商目录和详情 | SKU 产品库 |
+| --- | --- |
+| [![供应商目录及详情](assets/screenshots/04-suppliers.png)](assets/screenshots/04-suppliers.png) | [![SKU 产品库](assets/screenshots/05-product-library.png)](assets/screenshots/05-product-library.png) |
+| 合作状态、付款条件、联系人、产品系列 | 产品规格、供应商、MOQ、价格和交期 |
+
+### 询盘、寻源与报价
+
+| 客户询盘 | 采购比价矩阵 |
+| --- | --- |
+| [![客户询盘](assets/screenshots/06-inquiries.png)](assets/screenshots/06-inquiries.png) | [![采购比价矩阵](assets/screenshots/07-sourcing-comparison.png)](assets/screenshots/07-sourcing-comparison.png) |
+| 管理询盘、项目归属与需求状态 | 横向比较 SKU、供应商报价与交易条件 |
+
+| 客户报价 | 销售订单 |
+| --- | --- |
+| [![客户报价详情](assets/screenshots/08-customer-quotes.png)](assets/screenshots/08-customer-quotes.png) | [![销售订单详情](assets/screenshots/09-sales-orders.png)](assets/screenshots/09-sales-orders.png) |
+| 报价版本、审批、成本毛利及商务单证 | 订单状态、采购匹配、订单明细和执行进度 |
+
+### 采购、生产与物流履约
+
+| 采购订单 | 生产制造 |
+| --- | --- |
+| [![采购订单](assets/screenshots/10-purchase-orders.png)](assets/screenshots/10-purchase-orders.png) | [![生产制造与工单](assets/screenshots/11-manufacturing.png)](assets/screenshots/11-manufacturing.png) |
+| 销售与采购订单关联、采购状态 | 工单、生产批次及样品请求 |
+
+**物流货运与装柜信息** — 查看货运明细、装箱数量、毛重净重、CBM、承运商及运输进度。
+
+[![物流货运及装柜详情](assets/screenshots/13-shipments.png)](assets/screenshots/13-shipments.png)
+
+### 财务管理与经营分析
+
+| 应收账款 | 应付账款 |
+| --- | --- |
+| [![应收账款](assets/screenshots/14-receivables.png)](assets/screenshots/14-receivables.png) | [![应付账款](assets/screenshots/15-payables.png)](assets/screenshots/15-payables.png) |
+| 按币种查看回款进度、余额和逾期账款 | 跟踪供应商账款、付款计划及已付未付金额 |
+
+**报表与多维毛利排行** — 按客户、SKU 和供应商分析净利、成本、收入及回款，支持导出经营月报。
+
+[![报表与多维毛利排行](assets/screenshots/16-reports.png)](assets/screenshots/16-reports.png)
+
+### AI 辅助与表格导入工具
+
+| AI 寻源顾问 | Excel / CSV 导入沙箱 |
+| --- | --- |
+| [![AI 寻源顾问](assets/screenshots/17-ai-advisor.png)](assets/screenshots/17-ai-advisor.png) | [![Excel CSV 导入中心](assets/screenshots/18-import-center.png)](assets/screenshots/18-import-center.png) |
+| 可配置模型连接，分析结果经人工审核 | 上传、字段映射、数据校验、重复处理、确认后写入 |
 
 ## 适合谁使用
 
@@ -89,7 +156,7 @@ flowchart LR
 | 下载 | [直接下载 Windows 安装包（EXE）](https://github.com/kmm331752-ai/scims-beta-downloads/releases/download/v1.3.52-beta.5/Supplier-Customer-Management-System-Beta-Setup-1.3.52-beta.5.exe) |
 | 历史版本 | [GitHub Releases](https://github.com/kmm331752-ai/scims-beta-downloads/releases) |
 
-首次使用时，下载并安装软件，完成内测激活、选择本地工作区并创建管理员账号。可以先使用内置演示工作区熟悉操作，再逐步导入正式资料。
+首次使用请先[联系开发者申请试用与激活授权](#申请使用与联系开发者)，然后下载并安装软件、完成内测激活、选择本地工作区并创建管理员账号。可以先使用内置演示工作区熟悉操作，再逐步导入正式资料。
 
 `beta.4` 及后续版本默认配置 GitHub 更新源。管理员登录后，软件会自动检查新版，也可以通过「设置 → 应用更新」手动检查、下载并确认安装。升级前会创建工作区备份。
 
@@ -104,9 +171,17 @@ flowchart LR
 
 项目源码为私有项目。此公开仓库用于发布产品介绍、Windows 内测安装包及更新文件，便于试用和版本交流。
 
-## 联系交流
+## 申请使用与联系开发者
 
-如果你对供应商管理、外贸业务数字化、采购管理、Excel 工作流改善或 AI 与实际业务结合感兴趣，欢迎联系开发者 Lab 交流。也欢迎分享你在使用现有软件时遇到的真实问题、功能建议，或申请参加 SCIMS 内测。
+**如果你希望使用 SCIMS，请直接联系开发者 Lab。** 欢迎个人业务员、外贸公司、采购团队、供应链管理者，以及对项目感兴趣的同行咨询试用、业务适配与合作交流。
+
+申请使用流程
+
+1. 通过下方邮箱或微信二维码联系开发者，注明「SCIMS 试用申请」。
+2. 简单介绍你的行业和实际工作流程，例如供应商管理、询报价、跟单、财务或其他业务需求。
+3. 与开发者确认内测使用方式及激活授权，随后下载安装软件，先体验内置演示工作区，再按实际业务建档使用。
+
+也欢迎直接分享功能建议、实际业务难点或项目合作想法。
 
 **开发者 Lab**
 
@@ -117,4 +192,4 @@ flowchart LR
 </p>
 <p align="center">微信扫码添加好友 · <a href="assets/wechat-contact.jpg">查看原图</a></p>
 
-欢迎注明「SCIMS / 外贸 / 采购」，方便了解交流方向。
+欢迎注明「SCIMS 试用申请 / 外贸 / 采购 / 合作交流」，方便了解你的需求。
