@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/kmm331752-ai/scims-beta-downloads/releases/tag/v1.3.52-beta.8"><img src="https://img.shields.io/badge/Latest-v1.3.52--beta.8-2563eb?style=flat-square" alt="Latest Release v1.3.52-beta.8" /></a>
+  <a href="https://github.com/kmm331752-ai/scims-beta-downloads/releases/tag/v1.3.52-beta.9"><img src="https://img.shields.io/badge/Latest-v1.3.52--beta.9-2563eb?style=flat-square" alt="Latest Release v1.3.52-beta.9" /></a>
   <img src="https://img.shields.io/badge/Platform-Windows%20x64-0f172a?style=flat-square" alt="Windows x64" />
   <img src="https://img.shields.io/badge/Storage-Local%20SQLite%20%7C%20Offline--First-059669?style=flat-square" alt="Local SQLite Offline First" />
   <img src="https://img.shields.io/badge/Database%20Schema-v30-475569?style=flat-square" alt="Schema v30" />
@@ -18,7 +18,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/kmm331752-ai/scims-beta-downloads/releases/download/v1.3.52-beta.8/Supplier-Customer-Management-System-Beta-Setup-1.3.52-beta.8.exe"><strong>⬇ 直接下载 Windows 安装包 (v1.3.52-beta.8)</strong></a>
+  <a href="https://www.scims.gleeze.com"><strong>🌐 访问产品官网</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/kmm331752-ai/scims-beta-downloads/releases/download/v1.3.52-beta.9/Supplier-Customer-Management-System-Beta-Setup-1.3.52-beta.9.exe"><strong>⬇ 直接下载 Windows 安装包 (v1.3.52-beta.9)</strong></a>
   &nbsp;·&nbsp;
   <a href="#申请使用与联系开发者"><strong>申请免费内测码</strong></a>
   &nbsp;·&nbsp;
@@ -51,20 +53,23 @@
 
 ## 下载安装与自动更新
 
-### 最新内测版本：`v1.3.52-beta.8`
+### 最新内测版本：`v1.3.52-beta.9`
 
 | 项目 | 内容 |
 | --- | --- |
-| **当前最新** | `v1.3.52-beta.8`（2026-12-24，Latest） |
+| **当前最新** | `v1.3.52-beta.9`（2026-12-24，Latest） |
 | **适用平台** | Windows 10 / 11 (x64) |
-| **安装包直链** | [Supplier-Customer-Management-System-Beta-Setup-1.3.52-beta.8.exe](https://github.com/kmm331752-ai/scims-beta-downloads/releases/download/v1.3.52-beta.8/Supplier-Customer-Management-System-Beta-Setup-1.3.52-beta.8.exe)（142.1 MB） |
-| **SHA-256 校验值** | `6dbbbc3cff7c4f5ba515b084b49aca0591fcecb31d4ecf033a0e148fe558c1ae` |
+| **安装包直链** | [Supplier-Customer-Management-System-Beta-Setup-1.3.52-beta.9.exe](https://github.com/kmm331752-ai/scims-beta-downloads/releases/download/v1.3.52-beta.9/Supplier-Customer-Management-System-Beta-Setup-1.3.52-beta.9.exe)（142.1 MB） |
+| **SHA-256 校验值** | `7106f14de77f6380ac2f0500c897fc6a0b143500d1c8c3fb0347040dd9df93c1` |
 | **数据库结构** | Schema v30（老版本升级零数据损失） |
 | **历史版本** | [查看全部 GitHub Releases](https://github.com/kmm331752-ai/scims-beta-downloads/releases) |
 
-### 近期核心更新亮点（`beta.5` → `beta.8`）
+### 近期核心更新亮点（`beta.5` → `beta.9`）
 
-- **`v1.3.52-beta.8`（最新）**：
+- **`v1.3.52-beta.9`（最新）**：
+  - **自动创建桌面图标**：内测版开启 `createDesktopShortcut = always`，全新安装与在线升级完成后均自动在桌面生成「供应商客户信息管理系统 内测版」快捷方式。
+  - **内置官方网站入口**：默认预置产品官网 [https://www.scims.gleeze.com](https://www.scims.gleeze.com) 到顶部「帮助 → 官方网站」、设置页与内测激活页，并通过系统默认浏览器安全打开。
+- **`v1.3.52-beta.8`**：
   - **后台静默自动下载与 SHA-512 验签**：在「应用设置 → 应用更新」新增后台自动下载开关（内测版默认开启），管理员登录后自动检测已签名更新并在后台完成下载校验。
   - **底部状态栏常驻一键重启升级胶囊**：下载时显示实时进度，校验完毕后常驻绿色 `新版 vX.X.X 已就绪 · 重启升级` 按钮并弹出 20 秒提示，随时点击自动全量 ZIP 备份工作区并静默重启升级。
 - **`v1.3.52-beta.7`**：登录后更新提醒延长至 15 秒并精准跳转更新区；补齐软件内中/英双语《更新日志》；主进程按域拆包提速。
