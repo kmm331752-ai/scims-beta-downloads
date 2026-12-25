@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/kmm331752-ai/scims-beta-downloads/releases/tag/v1.3.53-beta.1"><img src="https://img.shields.io/badge/Latest-v1.3.53--beta.1-2563eb?style=flat-square" alt="Latest Release v1.3.53-beta.1" /></a>
+  <a href="https://github.com/kmm331752-ai/scims-trade-erp/releases/tag/v1.3.53-beta.1"><img src="https://img.shields.io/badge/Latest-v1.3.53--beta.1-2563eb?style=flat-square" alt="Latest Release v1.3.53-beta.1" /></a>
   <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20(M1--M4%20%2F%20Intel)-0f172a?style=flat-square" alt="Windows and macOS" />
   <img src="https://img.shields.io/badge/Storage-Local%20SQLite%20%7C%20Offline--First-059669?style=flat-square" alt="Local SQLite Offline First" />
   <img src="https://img.shields.io/badge/Database%20Schema-v30-475569?style=flat-square" alt="Schema v30" />
@@ -64,13 +64,13 @@
 
 | Платформа | Прямая ссылка на установщик | Размер | Особенности |
 | --- | --- | --- | --- |
-| **Windows 10 / 11 (x64)** | [Supplier-Customer-Management-System-Beta-Setup-1.3.53-beta.1.exe](https://github.com/kmm331752-ai/scims-beta-downloads/releases/download/v1.3.53-beta.1/Supplier-Customer-Management-System-Beta-Setup-1.3.53-beta.1.exe) | 142.1 MB | Автоярлык на рабочем столе + фоновая загрузка и обновление в 1 клик |
-| **macOS Apple Silicon (M1–M4)** | [Supplier-Customer-Management-System-Beta-1.3.53-beta.1-arm64.dmg](https://github.com/kmm331752-ai/scims-beta-downloads/releases/download/v1.3.53-beta.1/Supplier-Customer-Management-System-Beta-1.3.53-beta.1-arm64.dmg) | 174.9 MB | Нативный `arm64` DMG с ad-hoc подписью + проверка обновлений RSA/SHA-512 |
-| **macOS Intel (x64)** | [Supplier-Customer-Management-System-Beta-1.3.53-beta.1-x64.dmg](https://github.com/kmm331752-ai/scims-beta-downloads/releases/download/v1.3.53-beta.1/Supplier-Customer-Management-System-Beta-1.3.53-beta.1-x64.dmg) | 181.5 MB | Нативный `x64` DMG с ad-hoc подписью + проверка обновлений RSA/SHA-512 |
+| **Windows 10 / 11 (x64)** | [Supplier-Customer-Management-System-Beta-Setup-1.3.53-beta.1.exe](https://github.com/kmm331752-ai/scims-trade-erp/releases/download/v1.3.53-beta.1/Supplier-Customer-Management-System-Beta-Setup-1.3.53-beta.1.exe) | 142.1 MB | Автоярлык на рабочем столе + фоновая загрузка и обновление в 1 клик |
+| **macOS Apple Silicon (M1–M4)** | [Supplier-Customer-Management-System-Beta-1.3.53-beta.1-arm64.dmg](https://github.com/kmm331752-ai/scims-trade-erp/releases/download/v1.3.53-beta.1/Supplier-Customer-Management-System-Beta-1.3.53-beta.1-arm64.dmg) | 174.9 MB | Нативный `arm64` DMG с ad-hoc подписью + проверка обновлений RSA/SHA-512 |
+| **macOS Intel (x64)** | [Supplier-Customer-Management-System-Beta-1.3.53-beta.1-x64.dmg](https://github.com/kmm331752-ai/scims-trade-erp/releases/download/v1.3.53-beta.1/Supplier-Customer-Management-System-Beta-1.3.53-beta.1-x64.dmg) | 181.5 MB | Нативный `x64` DMG с ad-hoc подписью + проверка обновлений RSA/SHA-512 |
 
 - **SHA-256 (Windows EXE)**: `de79f339d2217b547a620e396641f0fab0f2a414faef287016b93dab9e378a01`
 - **Схема базы данных**: `v30` (обновление без потери данных)
-- **Все релизы**: [GitHub Releases](https://github.com/kmm331752-ai/scims-beta-downloads/releases)
+- **Все релизы**: [GitHub Releases](https://github.com/kmm331752-ai/scims-trade-erp/releases)
 
 ### Новое в `v1.3.53-beta.1`
 
