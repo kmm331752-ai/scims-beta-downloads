@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/kmm331752-ai/scims-trade-erp/releases/tag/v1.3.53-beta.1"><img src="https://img.shields.io/badge/Latest-v1.3.53--beta.1-2563eb?style=flat-square" alt="Latest Release v1.3.53-beta.1" /></a>
+  <a href="https://github.com/kmm331752-ai/scims-trade-erp/releases/tag/v1.3.53-beta.2"><img src="https://img.shields.io/badge/Latest-v1.3.53--beta.1-2563eb?style=flat-square" alt="Latest Release v1.3.53-beta.2" /></a>
   <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20(M1--M4%20%2F%20Intel)-0f172a?style=flat-square" alt="Windows and macOS" />
   <img src="https://img.shields.io/badge/Storage-Local%20SQLite%20%7C%20Offline--First-059669?style=flat-square" alt="Local SQLite Offline First" />
   <img src="https://img.shields.io/badge/Database%20Schema-v30-475569?style=flat-square" alt="Schema v30" />
@@ -63,19 +63,19 @@
 
 ## 下载安装与自动更新
 
-### 最新内测版本：`v1.3.53-beta.1`（2026-12-25）
+### 最新内测版本：`v1.3.53-beta.2`（2026-12-25）
 
 | 平台与芯片架构 | 安装包直链 | 大小 | 说明 |
 | --- | --- | --- | --- |
-| **Windows 10 / 11 (x64)** | [Supplier-Customer-Management-System-Beta-Setup-1.3.53-beta.1.exe](https://github.com/kmm331752-ai/scims-trade-erp/releases/download/v1.3.53-beta.1/Supplier-Customer-Management-System-Beta-Setup-1.3.53-beta.1.exe) | 142.1 MB | 自动创建桌面图标，支持后台自动下载验签与状态栏绿色胶囊一键重启升级 |
-| **macOS Apple Silicon（M1–M4）** | [Supplier-Customer-Management-System-Beta-1.3.53-beta.1-arm64.dmg](https://github.com/kmm331752-ai/scims-trade-erp/releases/download/v1.3.53-beta.1/Supplier-Customer-Management-System-Beta-1.3.53-beta.1-arm64.dmg) | 174.9 MB | 原生 `arm64` Ad-hoc 签名 DMG，内置 RSA/SHA-512 更新包校验与 Finder 打开覆盖升级 |
-| **macOS Intel（x64）** | [Supplier-Customer-Management-System-Beta-1.3.53-beta.1-x64.dmg](https://github.com/kmm331752-ai/scims-trade-erp/releases/download/v1.3.53-beta.1/Supplier-Customer-Management-System-Beta-1.3.53-beta.1-x64.dmg) | 181.5 MB | 原生 `x64` Ad-hoc 签名 DMG，内置 RSA/SHA-512 更新包校验与 Finder 打开覆盖升级 |
+| **Windows 10 / 11 (x64)** | [Supplier-Customer-Management-System-Beta-Setup-1.3.53-beta.2.exe](https://github.com/kmm331752-ai/scims-trade-erp/releases/download/v1.3.53-beta.2/Supplier-Customer-Management-System-Beta-Setup-1.3.53-beta.2.exe) | 142.1 MB | 自动创建桌面图标，支持后台自动下载验签与状态栏绿色胶囊一键重启升级 |
+| **macOS Apple Silicon（M1–M4）** | [Supplier-Customer-Management-System-Beta-1.3.53-beta.2-arm64.dmg](https://github.com/kmm331752-ai/scims-trade-erp/releases/download/v1.3.53-beta.2/Supplier-Customer-Management-System-Beta-1.3.53-beta.2-arm64.dmg) | 174.8 MB | 原生 `arm64` Ad-hoc 签名 DMG，内置 RSA/SHA-512 更新包校验与 Finder 打开覆盖升级 |
+| **macOS Intel（x64）** | [Supplier-Customer-Management-System-Beta-1.3.53-beta.2-x64.dmg](https://github.com/kmm331752-ai/scims-trade-erp/releases/download/v1.3.53-beta.2/Supplier-Customer-Management-System-Beta-1.3.53-beta.2-x64.dmg) | 181.4 MB | 原生 `x64` Ad-hoc 签名 DMG，内置 RSA/SHA-512 更新包校验与 Finder 打开覆盖升级 |
 
-- **Windows 安装包 SHA-256**：`de79f339d2217b547a620e396641f0fab0f2a414faef287016b93dab9e378a01`
+- **Windows 安装包 SHA-256**：`4df5a42f977ed297a22cc0b3e6d00dec507496bf80ef31c1936387bb915d67f4`
 - **数据库结构版本**：Schema `v30`（老版本升级零数据损失）
 - **历史版本**：[查看全部 GitHub Releases](https://github.com/kmm331752-ai/scims-trade-erp/releases)
 
-### `v1.3.53-beta.1` 核心更新亮点
+### `v1.3.53-beta.2` 核心更新亮点
 
 - **PDF / Excel 单据嵌入 SKU 产品缩略图**：报价单、PI、产品目录、SO、PO、RFQ、CI、PL 支持一键附带 SKU 缩略图；产品目录同步带出 HS 编码、装箱数、CBM 与毛重；示范沙盒预置 4 张 SKU 缩略图。
 - **一键打包外贸单证 ZIP（`PI + SO + CI + PL`）**：从销售订单或货运单一键导出成套 PDF/Excel 外贸单证压缩包并自动归档文件库。
